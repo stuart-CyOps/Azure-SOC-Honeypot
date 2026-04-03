@@ -3,8 +3,6 @@
 ## 📌 Project Overview
 The objective of this project was to construct a vulnerable cloud environment (honeypot) in Microsoft Azure to attract and analyze live cyberattacks. By configuring a Security Operations Center (SOC) using Microsoft Sentinel, I ingested, parsed, and visualized threat telemetry in real-time. 
 
-Observing automated scripts continuously probing an exposed virtual machine reinforces the necessity of zero-attack-surface engineering. Understanding attacker methodology is critical to designing secure web architecture, implementing strict Content Security Policies, and maintaining rigorous data privacy compliance.
-
 ## 🛠️ Architecture & Technologies Used
 * **Cloud Infrastructure:** Microsoft Azure (Virtual Machines, Virtual Networks, Network Security Groups)
 * **SIEM:** Microsoft Sentinel, Log Analytics Workspace (LAW)
@@ -46,7 +44,7 @@ Developed an interactive workbook in Microsoft Sentinel to visualize the threat 
 ![Workbook Created](images/WorkbookCreated.png)
 
 ## 📊 Findings & Threat Intelligence
-After exposing the honeynet, the telemetry revealed the following:
+After exposing the honeypot, the telemetry revealed the following:
 * **Automated Methodologies:** The speed and repetition of failed logins indicated the immediate use of automated password crackers scanning public IPs.
 * **Credential Targeting:** Attackers heavily relied on default administrative credentials (e.g., "Administrator", "guest") and attempted randomized names to find a backdoor.
 * **Attack Origins:** KQL correlations mapped high concentrations of brute-force attempts from specific international IPs.
